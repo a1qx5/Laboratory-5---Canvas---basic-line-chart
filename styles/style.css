@@ -1,0 +1,203 @@
+body {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    height: 100vh;
+    margin: 0;
+    font-family: Arial, sans-serif;
+    transition: background-color 0.3s;
+}
+
+.container {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 20px;
+}
+
+.controls {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 15px;
+    padding: 15px;
+    border-radius: 5px;
+    justify-content: center;
+}
+
+.control-group {
+    display: flex;
+    gap: 10px;
+    align-items: center;
+}
+
+button {
+    padding: 8px 15px;
+    cursor: pointer;
+    border: none;
+    border-radius: 4px;
+    font-size: 14px;
+}
+
+input[type="range"] {
+    width: 150px;
+}
+
+input[type="number"] {
+    width: 70px;
+    padding: 5px;
+    border-radius: 4px;
+}
+
+select {
+    padding: 5px 10px;
+    border-radius: 4px;
+    cursor: pointer;
+}
+
+#chartCanvas {
+    border: 1px solid black;
+    cursor: crosshair;
+}
+
+.stats-panel {
+    padding: 15px;
+    border-radius: 5px;
+    min-width: 200px;
+}
+
+.stats-panel h3 {
+    margin-top: 0;
+}
+
+.stat-item {
+    padding: 5px 0;
+    font-size: 14px;
+}
+
+.tooltip {
+    position: fixed;
+    padding: 8px 12px;
+    border-radius: 4px;
+    font-size: 12px;
+    pointer-events: none;
+    display: none;
+    z-index: 1000;
+}
+
+/* Light Mode */
+body.light {
+    background-color: #f0f0f0;
+}
+
+body.light .controls {
+    background-color: #fff;
+    border: 1px solid #ddd;
+}
+
+body.light .stats-panel {
+    background-color: #fff;
+    border: 1px solid #ddd;
+}
+
+body.light button {
+    background-color: #007bff;
+    color: white;
+}
+
+body.light button:hover {
+    background-color: #0056b3;
+}
+
+body.light input[type="number"], body.light select {
+    border: 1px solid #ccc;
+}
+
+body.light .tooltip {
+    background-color: rgba(0, 0, 0, 0.8);
+    color: white;
+    border: 1px solid #333;
+}
+
+/* Dark Mode */
+body.dark {
+    background-color: #1a1a1a;
+    color: #e0e0e0;
+}
+
+body.dark .controls {
+    background-color: #2d2d2d;
+    border: 1px solid #444;
+}
+
+body.dark .stats-panel {
+    background-color: #2d2d2d;
+    border: 1px solid #444;
+}
+
+body.dark button {
+    background-color: #4a4a4a;
+    color: #e0e0e0;
+}
+
+body.dark button:hover {
+    background-color: #5a5a5a;
+}
+
+body.dark input[type="number"], body.dark select {
+    background-color: #3a3a3a;
+    border: 1px solid #555;
+    color: #e0e0e0;
+}
+
+body.dark #chartCanvas {
+    border-color: #666;
+}
+
+body.dark .tooltip {
+    background-color: rgba(255, 255, 255, 0.9);
+    color: black;
+    border: 1px solid #ccc;
+}
+
+/* High Contrast Mode */
+body.contrast {
+    background-color: #000;
+    color: #fff;
+}
+
+body.contrast .controls {
+    background-color: #000;
+    border: 2px solid #fff;
+}
+
+body.contrast .stats-panel {
+    background-color: #000;
+    border: 2px solid #fff;
+}
+
+body.contrast button {
+    background-color: #fff;
+    color: #000;
+    border: 2px solid #000;
+}
+
+body.contrast button:hover {
+    background-color: #ff0;
+    color: #000;
+}
+
+body.contrast input[type="number"], body.contrast select {
+    background-color: #000;
+    border: 2px solid #fff;
+    color: #fff;
+}
+
+body.contrast #chartCanvas {
+    border: 3px solid #fff;
+}
+
+body.contrast .tooltip {
+    background-color: #ff0;
+    color: #000;
+    border: 2px solid #000;
+}
